@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+requests
+motor
+bson
+pymongo
+langgraph
+langchain-core
+langchain-openai
+langchain-google-genai
+google-generativeai
+tiktoken
